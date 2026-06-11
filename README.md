@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Akram Bouguessa
 
-<!--
-**akrambouguessa/AkramBouguessa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Security Agent & Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+🖥️ Hardware and PC Technology Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎮 Gamer
+
+🤖 Building and Exploring AI Projects
+
+🌧️ Nature, Rain and Animal Lover
+
+## About Me
+
+Passionate about technology, cybersecurity, AI, hardware and gaming. I enjoy learning new skills, exploring new technologies and working on personal projects.
+
+## Currently Learning
+
+- Python
+- AI Assistants
+- Cybersecurity Tools
+- Git & GitHub
+
+## Projects
+
+Coming Soon...
+
+## Connect
+
+GitHub: https://github.com/akrambouguessa
